@@ -1,0 +1,4 @@
+Research seminar: agent evaluation methods
+Jules: The written review is due on December 6.
+Mina: The course portal says the review closes on December 8.
+Use an empty database to measure retries from a reproducible starting point.

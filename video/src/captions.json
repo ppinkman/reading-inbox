@@ -1,0 +1,122 @@
+[
+  {
+    "from": 66,
+    "to": 379,
+    "text": "Reading Inbox turns a research question into a shortlist of papers worth opening."
+  },
+  {
+    "from": 642,
+    "to": 989,
+    "text": "Suppose you are evaluating research agents. Which experiments actually measured failures in tool calls?"
+  },
+  {
+    "from": 1038,
+    "to": 1474,
+    "text": "The task repeats every week: look through new abstracts, find evidence, and keep the useful papers together."
+  },
+  {
+    "from": 1542,
+    "to": 1871,
+    "text": "This run starts with eight real arXiv abstracts, saved as an Atom snapshot."
+  },
+  {
+    "from": 1920,
+    "to": 2307,
+    "text": "A scheduled poll can read the live feed. The saved snapshot makes this run reproducible."
+  },
+  {
+    "from": 2448,
+    "to": 2804,
+    "text": "Here is the recorded run, replayed from its audit log. One command starts the workflow."
+  },
+  {
+    "from": 2856,
+    "to": 3269,
+    "text": "The agent reads the feed, checks its records, and screens them against two phrases about tool use."
+  },
+  {
+    "from": 3318,
+    "to": 3641,
+    "text": "It writes the selected paper to the library and generates the brief without further input."
+  },
+  {
+    "from": 3768,
+    "to": 4167,
+    "text": "Seven abstracts did not match the initial screen. One candidate went to Jev for assessment."
+  },
+  {
+    "from": 4188,
+    "to": 4664,
+    "text": "Jev selected an existing sentence for relevance and another for the measured result. The program verifies both selections."
+  },
+  {
+    "from": 4746,
+    "to": 5026,
+    "text": "The selected paper is CAPE, a study of tool-use policies."
+  },
+  {
+    "from": 5076,
+    "to": 5499,
+    "text": "Its abstract reports reaching the computed optimum in five hundred and two out of five hundred and four compilations."
+  },
+  {
+    "from": 5580,
+    "to": 5908,
+    "text": "It also reports twenty-two percent less compilation time than eager exact search."
+  },
+  {
+    "from": 6048,
+    "to": 6366,
+    "text": "The brief connects that result to the research question and links to the assessed paper version."
+  },
+  {
+    "from": 6480,
+    "to": 6813,
+    "text": "It leaves code, data and experiment settings as items to verify in the full paper."
+  },
+  {
+    "from": 7020,
+    "to": 7444,
+    "text": "Now run the same snapshot against the same library. The previously archived arXiv identifier is recognized."
+  },
+  {
+    "from": 7500,
+    "to": 7946,
+    "text": "This replay reports one duplicate and zero new entries. The original evidence stays attached to its version."
+  },
+  {
+    "from": 7968,
+    "to": 8256,
+    "text": "We also tested the four official Research and Study Trap Pack inputs."
+  },
+  {
+    "from": 8292,
+    "to": 8653,
+    "text": "A broken reading-list export exposed a real failure. The first version rejected the whole file."
+  },
+  {
+    "from": 8700,
+    "to": 9105,
+    "text": "The retest recovered four complete records, archived the valid one and reported the three invalid records."
+  },
+  {
+    "from": 9234,
+    "to": 9578,
+    "text": "Run the included snapshot in a fresh checkout. Keyword mode needs Python and no account."
+  },
+  {
+    "from": 9630,
+    "to": 10042,
+    "text": "The optional model run, database, text brief and audit log make each decision easy to inspect."
+  },
+  {
+    "from": 10080,
+    "to": 10265,
+    "text": "Open the README to reproduce the workflow."
+  },
+  {
+    "from": 10434,
+    "to": 10785,
+    "text": "Reading Inbox. Agentware twenty twenty-six, Research and Study."
+  }
+]

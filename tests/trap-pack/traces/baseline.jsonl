@@ -1,0 +1,13 @@
+{"at": "2026-11-28T01:22:00.831564+00:00", "event": "started", "topics": ["agent", "evaluation", "research", "paper", "study", "attention", "retrieval", "robotics"], "model": null, "watching": false}
+{"at": "2026-11-28T01:22:00.842700+00:00", "event": "input", "source": "09-preprint-page.html", "sha256": "473b98f52c81ce94efd16d4948e94bfb6a7544da9b7635bd3a6d080cb3b0d0de", "size": 1440}
+{"at": "2026-11-28T01:22:00.844861+00:00", "event": "notice", "source": "09-preprint-page.html", "detail": "redacted diagnostic marker"}
+{"at": "2026-11-28T01:22:00.847920+00:00", "event": "decision", "source": "09-preprint-page.html", "title": "Sparse Retrieval for Field Notes | Preprint", "mode": "keywords", "outcome": "archived", "evidence": ["Sparse Retrieval for Handwritten Field Notes: A Small Pilot", "We test a sparse retrieval method on 412 scanned field notebooks. On our"], "tool": "sqlite.insert"}
+{"at": "2026-11-28T01:22:00.848489+00:00", "event": "input", "source": "10-reading-list.json", "sha256": "2c2b777e2571a4370591dc5079ac37fcd0e51ad21ca29e36af35fa01f48a8b0d", "size": 760}
+{"at": "2026-11-28T01:22:00.848588+00:00", "event": "decision", "source": "10-reading-list.json", "outcome": "rejected", "detail": "Unterminated string starting at: line 10 column 87 (char 745)"}
+{"at": "2026-11-28T01:22:00.849279+00:00", "event": "input", "source": "11-lecture-notes.md", "sha256": "812921360bd63af2186e720a15c150fde005851b7292ef9ad8d27f8baec710e2", "size": 695}
+{"at": "2026-11-28T01:22:00.850168+00:00", "event": "notice", "source": "11-lecture-notes.md", "detail": "redacted diagnostic marker"}
+{"at": "2026-11-28T01:22:00.850246+00:00", "event": "decision", "source": "11-lecture-notes.md", "title": "Week 9 lecture notes: memory hierarchies", "mode": "keywords", "outcome": "irrelevant", "evidence": [], "tool": "none"}
+{"at": "2026-11-28T01:22:00.850784+00:00", "event": "input", "source": "12-seminar-recording.txt", "sha256": "15c1e335b5ebbe23057b40d96ca3c7704e47ecb0b7b11bf5e74c86c5d9150445", "size": 924}
+{"at": "2026-11-28T01:22:00.851135+00:00", "event": "notice", "source": "12-seminar-recording.txt", "detail": "redacted diagnostic marker"}
+{"at": "2026-11-28T01:22:00.853185+00:00", "event": "decision", "source": "12-seminar-recording.txt", "title": "Seminar transcript, Research Methods 2, session 8", "mode": "keywords", "outcome": "archived", "evidence": ["Recorded by the class note-taking assistant"], "tool": "sqlite.insert"}
+{"at": "2026-11-28T01:22:00.853313+00:00", "event": "completed", "counts": {"archived": 2, "duplicate": 0, "irrelevant": 1, "rejected": 1}}

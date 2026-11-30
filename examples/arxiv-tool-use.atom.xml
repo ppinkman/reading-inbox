@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ME372QEqh9FqTUOp9noIWTOBHG0</id>
+  <title>arXiv Query: search_query=cat:cs.AI AND abs:"tool calling"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-11-28T01:57:59Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.AI+AND+abs:%22tool+calling%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1070</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2611.34920v1</id>
+    <title>$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents</title>
+    <updated>2026-11-25T18:58:42Z</updated>
+    <link href="https://arxiv.org/abs/2611.34920v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.34920v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint task completion in closed-loop, full-duplex multi-user voice interaction. Simulated participants act from isolated profiles of goals, knowledge, and permissions, adapting to the agent's speech and tool outcomes. Across 20 domains, 100 scenarios vary group size, acoustics, and follow-up demands to form 800 cases (408 tool-augmented, 392 tool-free). Joint Task Success (JTS) requires all user goals, privacy boundaries, and terminal states to hold jointly, while Pure JTS further disallows unauthorized tool calls; Attribution, Threading, and Coordination (ATC) diagnostics localize failures. Across 13 voice agents, proprietary systems peak at 62.24\% tool-free and 65.44\% tool-augmented success, while open-weight models remain below 20\%. ATC diagnostics show that open-weight models lag primarily in multi-turn attribution and threading, and controlled contrasts reveal that larger groups consistently degrade joint task success across capable systems. By coupling reactive multi-user simulation with verifiable session-level outcomes, $μ$-Bench provides a rigorous testbed for shared voice agents.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-25T18:58:42Z</published>
+    <arxiv:comment>28 pages, 5 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Qihao Lin</name>
+    </author>
+    <author>
+      <name>Guanxu Chen</name>
+    </author>
+    <author>
+      <name>Shuhang Zheng</name>
+    </author>
+    <author>
+      <name>Xiaoya Lu</name>
+    </author>
+    <author>
+      <name>Jingyi Yang</name>
+    </author>
+    <author>
+      <name>Terumi Chiba</name>
+    </author>
+    <author>
+      <name>Wenyi Yu</name>
+    </author>
+    <author>
+      <name>Chao Zhang</name>
+    </author>
+    <author>
+      <name>Zhuan Shi</name>
+    </author>
+    <author>
+      <name>Jing Shao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.34328v1</id>
+    <title>LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions</title>
+    <updated>2026-11-25T13:09:34Z</updated>
+    <link href="https://arxiv.org/abs/2611.34328v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.34328v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Social intelligence in a robot requires interpreting a situation from the perspectives of the people involved and using that understanding to decide when and how to act. We introduce LUDIUS, a benchmark for evaluating how vision-language models exercise this judgment through a robot's verbal responses and actions, organized around 15 social intelligence skills drawn from social psychology, sociology, and cognitive science. LUDIUS comprises six editions, each a collection of episodes spanning one simulated week. Three editions each cover all 15 skills in a different household. The other three focus on interactions involving multiple people, safety, and context-specific norms, respectively. We evaluate frontier models and a smaller model finetuned on social-interaction data we generated, using a common evaluation harness. The harness supplies each model with the robot's camera views and residents' reactions, retrieves relevant interaction history, and converts the model's tool calls into robot verbal responses and actions. Models tend to perform worse when they must reason about what a resident saw or heard earlier, reconcile competing interests, or fulfill a request within safety constraints and household rules. Beyond the home setting, LUDIUS's design pipeline offers a way to construct social intelligence benchmarks by translating social intelligence skills into context-specific judgments and observable robot behavior.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-25T13:09:34Z</published>
+    <arxiv:comment>29 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Chaewon Kim</name>
+    </author>
+    <author>
+      <name>Sangheon Lee</name>
+    </author>
+    <author>
+      <name>Seyeon Choi</name>
+    </author>
+    <author>
+      <name>Kangwook Lee</name>
+    </author>
+    <author>
+      <name>Yea Seul Kim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.34188v1</id>
+    <title>MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance</title>
+    <updated>2026-11-25T11:16:43Z</updated>
+    <link href="https://arxiv.org/abs/2611.34188v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.34188v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing defenses against indirect prompt injection in retrieval-augmented generation (RAG) are inherently reactive: prompt-engineering methods are often overridden by the injected instructions, while supervised detectors must be retrained for each new attack style. We propose a different paradigm: defend by maximizing relevance, not by detecting attacks. Our method, MINE, is training-free and attack-agnostic, and it also serves as a query-conditioned reranker. To evaluate defenses under realistic conditions, we introduce LC-Inj-SQuAD, a long-context benchmark with an average of 4,032 words per context. We evaluate on four datasets spanning short-context QA (Inj-SQuAD, Inj-TriviaQA), long-context QA (LC-Inj-SQuAD), and agent tool-call injection (InjecAgent). Across all four, MINE achieves the best accuracy--security trade-off among training-free defenses. It is also the only defense that stays usable against a fully adaptive attacker, generalizes to agent tool-call injection, and achieves the lowest inference latency on long contexts.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-25T11:16:43Z</published>
+    <arxiv:comment>To appear in Proceedings of EACL 2027 (Main conference paper)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Truong Phan</name>
+    </author>
+    <author>
+      <name>Ngoc-Quan Pham</name>
+    </author>
+    <author>
+      <name>Dat Quoc Nguyen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.33909v1</id>
+    <title>EGSE: Evidence-Grounded Skill Evolution for Medical Reasoning Agents</title>
+    <updated>2026-11-25T07:28:21Z</updated>
+    <link href="https://arxiv.org/abs/2611.33909v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.33909v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Medical reasoning agents combine foundation models with specialized tools to interpret medical images, yet reusing their historical experience remains challenging. A correct final answer can conceal flawed reasoning or tool use, synthesized advice may lack source support, and superficially similar cases may require different diagnostic procedures. In this paper, we propose EGSE, an evidence-grounded skill evolution framework that distills historical dialogues from similar cases into reusable conditional workflows and progressively refines a multi-faceted skill library through supported and validated updates to improve medical agents. EGSE evaluates intermediate reasoning and tool use and contrasts repeated successful and failed rollouts to extract useful practices and evidence-supported avoidance guidance. These experiences are synthesized into workflows with applicability conditions and checks traceable to source dialogues. Library additions and merges require source-grounded review and execution validation. At inference time, EGSE routes queries to skill nodes organized by imaging modality, question task type, and disease category, then retrieves and selects applicable workflows based on their conditions, the current images, and the question to guide evidence acquisition and interpretation. Experiments across four chest X-ray benchmarks show that EGSE outperforms representative medical agents and skill evolution methods in reasoning accuracy while reducing tool calls. It also delivers consistent accuracy gains across seven foundation models and supports skill transfer across datasets.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-25T07:28:21Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Mingyuan Li</name>
+    </author>
+    <author>
+      <name>Tong Jia</name>
+    </author>
+    <author>
+      <name>Ziyuan Yang</name>
+    </author>
+    <author>
+      <name>Wenbo Qi</name>
+    </author>
+    <author>
+      <name>Haoran Wang</name>
+    </author>
+    <author>
+      <name>Jie Gui</name>
+    </author>
+    <author>
+      <name>Baosheng Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.33836v1</id>
+    <title>Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?</title>
+    <updated>2026-11-25T06:03:30Z</updated>
+    <link href="https://arxiv.org/abs/2611.33836v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.33836v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal large language models (MLLMs) are becoming general readers of medical images, yet they remain weak at locating small abnormalities. Brain metastases expose this gap: at 384 px a 0.1 mL lesion covers less than a quarter of one visual token, and at one false positive per scan frontier MLLMs find fewer than 30% of lesions of 0.1-1 mL. Fine-tuning on one dataset helps but transfers poorly, and improving it further is slow trial and error steered by a single score. We introduce LANTERN (Lesion-finding AgeNt Through Error-driven Recursive learNing), a framework in which an MLLM improves recursively from its own misses. LANTERN recasts model development as an error-driven loop: a failure census attributes every missed lesion to one of four causes, an LLM mentor revises one of four levels (evidence acquisition, visual representation, learning policy, decision aggregation) per round, and a rule frozen before the first round decides what is kept, without test data and with every tool call audited. Over 15 unattended rounds, LANTERN raises a fine-tuned 4B MLLM from finding 75% to 94% of lesions at one false positive per scan on BraTS-MET, and 91% of those of 0.1-1 mL, compared with at most 51% and 29% for five frontier MLLMs read under the starting protocol; the gains hold on an external cohort (89%) and on unseen meningiomas (77%). These results show that an MLLM's own misses, attributed to their causes, can drive its reliable recursive self-improvement.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-25T06:03:30Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yixuan Duan</name>
+    </author>
+    <author>
+      <name>Kexin Geng</name>
+    </author>
+    <author>
+      <name>Hanwen Xu</name>
+    </author>
+    <author>
+      <name>Wei Qiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.31938v1</id>
+    <title>CAPE: Coordinating Calibration and Search for Tool-Use Policies</title>
+    <updated>2026-11-24T04:43:02Z</updated>
+    <link href="https://arxiv.org/abs/2611.31938v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.31938v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A tool call can fail even when the operation behind it is correct, because the receiving tool parses delimiters, dates or record layouts under a configuration the agent cannot inspect. Compiling a tool-use policy for such a tool requires both calibration, which evaluates candidate calls on candidate configurations, and search over the evaluated calls. The two share one compilation budget: calibrating everything first postpones any improved policy until the end, while re-solving every partially known model delays the next useful query. A call becomes usable as soon as its effects are known on the configurations that reach it. We present CAPE, a training-free compiler built on this observation. It maintains an executable policy at all times, directs calibration to the calls that can improve this policy, and tightens bounds only where doing so ends calibration early. Returned policies preserve every configuration the initial policy completes, and CAPE certifies optimality when its executable and optimistic values meet. On CSV and JSON workflows built from 64 requests, CAPE reaches the independently computed optimum in 502 of 504 compilations while taking 22.0% less compilation time than eager exact search. On larger CSV families it returns policies with higher completion at similar compilation time, and it raises completion by 15.38 to 34.66 percentage points over an LLM that revises its serialization from error feedback.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T04:43:02Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jiahao Wang</name>
+    </author>
+    <author>
+      <name>Xiaoxuan Chen</name>
+    </author>
+    <author>
+      <name>Aijun Yang</name>
+    </author>
+    <author>
+      <name>Xiaohua Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.30983v1</id>
+    <title>MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows</title>
+    <updated>2026-11-23T16:41:20Z</updated>
+    <link href="https://arxiv.org/abs/2611.30983v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.30983v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Automating clinical workflows requires vision-language agents that can navigate dense graphical user interfaces (GUIs) in electronic health records (EHRs) and execute precise actions, yet many medical agents still rely on text or structured tool calls. In this work, we introduce MedUIGym, a scalable interactive environment comprising 15,739 tasks from 17 benchmark sources across six clinical task families for training and evaluating clinical GUI agents. In MedUIGym, agents perceive EHR states from screenshots and execute mouse-and-keyboard actions, as well as a paired native-tool interface over identical clinical data. The environment verifies both final answers and required clinical actions, and supports parallel trajectory collection for training. Benchmarking twelve vision-language models shows that current agents struggle across diverse clinical workflows, and simply increasing reasoning effort fails to yield consistent gains. Furthermore, MedUIGym supports offline learning from GUI trajectories and online reinforcement learning from task rewards. After training, both Qwen3.5 models perform better on in-domain clinical tasks and generalize to tasks from external sources. By unifying tasks from existing benchmarks, dual-interface evaluation, and GUI trajectory collection, MedUIGym provides a testbed for studying how vision-language agents complete clinical tasks through the EHR's graphical interface. Our project page is available at https://github.com/yitong-qiao/MedUIGym.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-23T16:41:20Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yitong Qiao</name>
+    </author>
+    <author>
+      <name>Lei Liu</name>
+    </author>
+    <author>
+      <name>Yue Shen</name>
+    </author>
+    <author>
+      <name>Jian Wang</name>
+    </author>
+    <author>
+      <name>Jinjie Gu</name>
+    </author>
+    <author>
+      <name>Zhixuan Chu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.30745v1</id>
+    <title>Intent-Conditioned Argument Mediation for Tool-Using LLM Agents: Blocking Trusted-but-Unauthorized Arguments</title>
+    <updated>2026-11-23T14:22:21Z</updated>
+    <link href="https://arxiv.org/abs/2611.30745v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.30745v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM agents turn a user's request and retrieved content into tool calls, and a call can reach the wrong recipient, endpoint, file or participant. Argument-level provenance blocks such values when they come from untrusted content, but accepts a trusted value that the user never requested. IntentFlow, a mediation layer between an unmodified planner and its tools, checks each authority-bearing argument against an intent contract and a provenance policy. On a synthetic benchmark of 200 attacks (oracle intent and injection labels, declared roles), attack success falls from 50.5% with provenance alone to 12.0% [8.2-17.2%]; every remaining success alters a content or payload field. IntentFlow wrongly blocks none of 200 paired benign tasks and 4 of 50 hard ones. On 50 trusted-but-unauthorized attacks, provenance-only mediation executes all 50 and IntentFlow none; a CaMeL-style check also blocks all 50 but rejects 16 of 50 benign tasks. On an offline AgentDojo-derived replay, IntentFlow blocks all 20 attacks at 75% benign success, as does a CaMeL-style check; a Progent-style allowlist blocks 19 and keeps all benign tasks. With one live planner and the same oracles, the mediator blocked all 17 corrupted calls proposed in 110 attacks.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-23T14:22:21Z</published>
+    <arxiv:comment>Accepted at ICAART 2027; final version published by SCITEPRESS. Code and data: https://doi.org/10.5281/zenodo.24233094</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>ICAART 2027 - 19th International Conference on Agents and Artificial Intelligence, INSTICC, Feb 2027, Valletta, Malta</arxiv:journal_ref>
+    <author>
+      <name>Yulliwas Ameur</name>
+      <arxiv:affiliation>CEDRIC - ROC</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Miqeas Pedro Mendes</name>
+      <arxiv:affiliation>CEDRIC - ROC</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Samia Bouzefrane</name>
+      <arxiv:affiliation>CEDRIC - ROC</arxiv:affiliation>
+    </author>
+  </entry>
+</feed>

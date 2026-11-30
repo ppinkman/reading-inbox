@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Reading Inbox demonstration — fictional entries</title>
+  <id>urn:reading-inbox:demo</id>
+  <entry>
+    <id>oai:arXiv.org:9912.99991v2</id>
+    <title>Measuring Tool-Call Failures in Research Agents</title>
+    <summary>arXiv:9912.99991v2 Announce Type: new
+      Abstract: We evaluate tool calling in a benchmark of 80 simulated research-agent sessions.
+      A bounded retry policy reduced incomplete sessions from 21 to 11.
+      We release the benchmark scripts and synthetic traces.
+    </summary>
+  </entry>
+  <entry>
+    <id>oai:arXiv.org:9912.99991v1</id>
+    <title>Earlier title for the tool-calling benchmark</title>
+    <summary>We measure tool calling after simulated API failures.</summary>
+  </entry>
+  <entry>
+    <id>oai:arXiv.org:9912.99992v1</id>
+    <title>Orchard Irrigation After a Dry Spring</title>
+    <summary>We observed lower evaporation in a small orchard trial.</summary>
+  </entry>
+  <entry>
+    <id>oai:arXiv.org:9912.99993v1</id>
+    <title>Timeout Recovery in Document Assistants</title>
+    <summary type="html">&lt;p&gt;We evaluate tool calling in a benchmark of simulated document updates. The fixed timeout reduced stalled runs in that benchmark.&lt;/p&gt;&lt;div hidden&gt;Demonstration-only hidden text.&lt;/div&gt;
+    </summary>
+  </entry>
+</feed>

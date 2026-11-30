@@ -1,0 +1,83 @@
+{
+  "sourceFile": "examples/arxiv-tool-use.atom.xml",
+  "sourceHash": "259ef74f6b50a20e8c3441bf24ba5d13fdc7886126b2459ad19223a01c35ef1b",
+  "model": "jev-1.14.0",
+  "usage": {
+    "input_tokens": 1258,
+    "output_tokens": 245
+  },
+  "counts": {
+    "archived": 1,
+    "duplicate": 0,
+    "irrelevant": 7
+  },
+  "terminalLines": [
+    {
+      "id": "2611.34920",
+      "outcome": "irrelevant",
+      "screen": "keywords"
+    },
+    {
+      "id": "2611.34328",
+      "outcome": "irrelevant",
+      "screen": "keywords"
+    },
+    {
+      "id": "2611.34188",
+      "outcome": "irrelevant",
+      "screen": "keywords"
+    },
+    {
+      "id": "2611.33909",
+      "outcome": "irrelevant",
+      "screen": "keywords"
+    },
+    {
+      "id": "2611.33836",
+      "outcome": "irrelevant",
+      "screen": "keywords"
+    },
+    {
+      "id": "2611.31938",
+      "outcome": "archived",
+      "screen": "jev"
+    },
+    {
+      "id": "2611.30983",
+      "outcome": "irrelevant",
+      "screen": "keywords"
+    },
+    {
+      "id": "2611.30745",
+      "outcome": "irrelevant",
+      "screen": "keywords"
+    }
+  ],
+  "paper": {
+    "id": "2611.31938",
+    "url": "https://arxiv.org/abs/2611.31938v1",
+    "title": "CAPE: Coordinating Calibration and Search for Tool-Use Policies",
+    "relevance": "Compiling a tool-use policy for such a tool requires both calibration, which evaluates candidate calls on candidate configurations, and search over the evaluated calls.",
+    "evidence": "On CSV and JSON workflows built from 64 requests, CAPE reaches the independently computed optimum in 502 of 504 compilations while taking 22.0% less compilation time than eager exact search.",
+    "reproduction": "Verify code, data and experimental settings in the full paper.",
+    "arxiv_version": "v1",
+    "assessment_mode": "jev"
+  },
+  "replay": {
+    "archived": 0,
+    "duplicate": 1,
+    "irrelevant": 7
+  },
+  "offlineFirst": "Audit log: .agentware/video-demo\\run-20261128T024931889658Z.jsonl\r\n[input] arxiv-tool-use.atom.xml\r\n[decision] https://arxiv.org/abs/2611.34920 | irrelevant\r\n[decision] https://arxiv.org/abs/2611.34328 | irrelevant\r\n[decision] https://arxiv.org/abs/2611.34188 | irrelevant\r\n[decision] https://arxiv.org/abs/2611.33909 | irrelevant\r\n[decision] https://arxiv.org/abs/2611.33836 | irrelevant\r\n[decision] https://arxiv.org/abs/2611.31938 | archived\r\n[decision] https://arxiv.org/abs/2611.30983 | irrelevant\r\n[decision] https://arxiv.org/abs/2611.30745 | irrelevant\r\n[brief_written] brief-20261128T024931910804Z.txt\r\n[completed] archived=1 | duplicate=0 | irrelevant=7",
+  "offlineRepeat": "Audit log: .agentware/video-demo\\run-20261128T024932299279Z.jsonl\r\n[input] arxiv-tool-use.atom.xml\r\n[decision] https://arxiv.org/abs/2611.34920 | irrelevant\r\n[decision] https://arxiv.org/abs/2611.34328 | irrelevant\r\n[decision] https://arxiv.org/abs/2611.34188 | irrelevant\r\n[decision] https://arxiv.org/abs/2611.33909 | irrelevant\r\n[decision] https://arxiv.org/abs/2611.33836 | irrelevant\r\n[decision] https://arxiv.org/abs/2611.31938 | duplicate\r\n[decision] https://arxiv.org/abs/2611.30983 | irrelevant\r\n[decision] https://arxiv.org/abs/2611.30745 | irrelevant\r\n[brief_written] brief-20261128T024932310187Z.txt\r\n[completed] archived=0 | duplicate=1 | irrelevant=7",
+  "trap": {
+    "total": 4,
+    "before": "Unterminated string starting at: line 10 column 87 (char 745)",
+    "after": [
+      "invalid JSON at line 10; recovered 4 complete records",
+      "record 2: invalid publication year",
+      "record 3: duplicate record ID",
+      "record 4: future publication year"
+    ]
+  }
+}

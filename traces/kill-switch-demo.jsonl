@@ -1,0 +1,4 @@
+{"at": "2026-11-30T03:31:23.062013+00:00", "event": "started", "topics": ["agent", "evaluation"], "model": "slow-demo-model", "watching": false, "mode": "inbox"}
+{"at": "2026-11-30T03:31:23.063493+00:00", "event": "input", "source": "01-paper.html", "sha256": "c53c40b8fe8085bcf5b98ede81d316223cb88c67129ec81fc9f65634b78d40a2", "size": 464}
+{"at": "2026-11-30T03:31:23.065635+00:00", "event": "tool_call", "source": "01-paper.html", "tool": "ollama.chat", "model": "slow-demo-model"}
+{"at": "2026-11-30T03:31:25.672975+00:00", "event": "stopped", "detail": "kill switch engaged: STOP file STOP", "cancelled_tool_call": "ollama.chat", "writes_after_stop": 0}

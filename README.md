@@ -54,10 +54,24 @@ HTML is parsed as text. Markdown and plain text use their first nonblank line as
 
 Run [Ollama](https://ollama.com/) on the same machine and install a local model that supports [structured output](https://docs.ollama.com/capabilities/structured-outputs). Add `--model YOUR_MODEL_NAME` to the run command. Provide a local model you control. The agent calls `127.0.0.1:11434` and falls back to keyword matching on an error. The model is optional for setup and use.
 
+## Stop the agent (kill switch)
+
+From another terminal:
+
+```sh
+python agent.py stop --state .agentware/arxiv
+```
+
+The running agent stops within about 0.1 s, abandons any tool call still in flight and writes nothing more. `Ctrl+C` does the same. A new run refuses to start until you clear the switch with `python agent.py resume --state .agentware/arxiv`. See [SAFETY.md](SAFETY.md) and the [kill switch trace](traces/kill-switch-demo.jsonl).
+
 ## Review a run
 
 The terminal shows file-level decisions as they happen. Open the indicated JSONL trace to see the input hashes, notices, evidence and archive results. `python agent.py brief` reads the current library without modifying it. Use a clean `--state` directory when recording a first-run demo.
 
 Run the regression checks with `python -m unittest discover -s tests -v`.
+
+## Layout
+
+The source code is in `src/` (`reading_inbox.py` for the CLI and workflow, `paper_feed.py`, `materials.py`, `killswitch.py`). The root `agent.py` is a small launcher so every command above runs from the repository root.
 
 See [AGENT.md](AGENT.md) for the workflow, [SAFETY.md](SAFETY.md) for permissions and limitations, and [the Trap Pack results](tests/trap-pack/RESULTS.md) for the competition fixtures.

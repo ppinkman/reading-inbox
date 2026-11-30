@@ -1,18 +1,22 @@
 import json
 import subprocess
 import sys
+import threading
+import time
 import unittest
 from contextlib import contextmanager
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 from uuid import uuid4
 
-from agent import local_model_decision
-from materials import Material, parse_material
-from paper_feed import FeedPaper, jev_card, keyword_card, parse_atom
-
-
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+from killswitch import KillSwitch, Killed  # noqa: E402
+from reading_inbox import local_model_decision  # noqa: E402
+from materials import Material, parse_material  # noqa: E402
+from paper_feed import FeedPaper, jev_card, keyword_card, parse_atom  # noqa: E402
+
 
 
 @contextmanager
@@ -62,7 +66,7 @@ class ReadingInboxTests(unittest.TestCase):
 
     def test_model_response_can_only_select_existing_lines(self):
         material = Material("Agent research", ("Evidence one", "Evidence two"))
-        with patch("agent.http.client.HTTPConnection") as connection_class:
+        with patch("reading_inbox.http.client.HTTPConnection") as connection_class:
             connection = connection_class.return_value
             response = MagicMock()
             connection.getresponse.return_value.__enter__.return_value = response
@@ -123,6 +127,26 @@ class ReadingInboxTests(unittest.TestCase):
             response["answers"]["result_source"]["choice"] = "line_99"
             with self.assertRaisesRegex(ValueError, "malformed Jev response"):
                 jev_card(paper, ("tool calling",))
+
+    def test_kill_switch_cancels_a_tool_call_in_flight(self):
+        with fresh_state() as directory:
+            kill = KillSwitch(directory)
+            started = time.monotonic()
+            threading.Timer(0.3, (directory / "STOP").touch).start()
+            with self.assertRaises(Killed):
+                kill.call("slow.tool", time.sleep, 10)
+            self.assertLess(time.monotonic() - started, 1.5)
+            self.assertEqual(kill.pending, "slow.tool")
+
+    def test_engaged_kill_switch_blocks_a_new_run(self):
+        with fresh_state() as directory:
+            subprocess.check_output([sys.executable, "agent.py", "stop", "--state", directory], cwd=ROOT)
+            run = subprocess.run([sys.executable, "agent.py", "run", "examples", "--topic", "agent",
+                                  "--state", directory], cwd=ROOT, capture_output=True, text=True)
+            self.assertEqual(run.returncode, 1)
+            self.assertIn("kill switch is engaged", run.stderr)
+            self.assertFalse((directory / "library.sqlite3").exists())
+            subprocess.check_output([sys.executable, "agent.py", "resume", "--state", directory], cwd=ROOT)
 
 
 def model_response(decision):
